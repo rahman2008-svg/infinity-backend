@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Backend",
+  "description": "Architectural blueprint and design explorer for Infinity Backend, a high-volume Firebase alternative.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
